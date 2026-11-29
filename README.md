@@ -86,7 +86,7 @@ Quatro projetos em destaque, com capturas reais, código disponível e decisões
 
 ---
 
-**Mais projetos:** [ExpenseHub](https://github.com/duduescudero/expensehub) (API de reembolsos com ASP.NET Identity, RabbitMQ e worker em C#) · [IoT Control](https://github.com/duduescudero/iot-control-mqtt) (React Native e MQTT) · [PokeIdle Manager](https://github.com/duduescudero/pokeidle-manager) (desktop orientado a eventos)
+**Mais projetos:** [PokeIdle Manager](https://github.com/duduescudero/pokeidle-manager) (desktop orientado a eventos)
 
 O **[portfólio](https://duduescudero.github.io/)** reúne os casos de estudo, capturas e aprendizados. Ele também é um projeto: **Astro, TypeScript, acessibilidade, identidade própria e efeitos opcionais**. [Ver código ↗](https://github.com/duduescudero/duduescudero.github.io)
 
