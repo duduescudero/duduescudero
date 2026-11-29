@@ -80,7 +80,7 @@ Quatro projetos em destaque, com capturas reais, código disponível e decisões
 
 `Python / FastAPI` `C# / .NET` `PostgreSQL` `scikit-learn` `React Native`
 
-**[Conhecer o projeto ↗](https://duduescudero.github.io/projetos/alerta-enchente/)** · [API](https://github.com/duduescudero/alerta-enchente-api) · [API .NET](https://github.com/duduescudero/alerta-enchente-dotnet) · [Machine Learning](https://github.com/duduescudero/alerta-enchente-ml) · [Mobile](https://github.com/duduescudero/alerta-enchente-mobile)
+**[Conhecer o projeto ↗](https://duduescudero.github.io/projetos/alerta-enchente/)** · [Código no GitHub](https://github.com/duduescudero/alerta-enchente)
 
 <sub>Projeto acadêmico · FIAP · Equipe de cinco integrantes · Dados das regiões simulados para a demonstração.</sub>
 
