@@ -1,32 +1,28 @@
 {
-  "updated": "29/11/2026",
-  "totalContributions": 149,
+  "updated": "30/11/2026",
+  "totalContributions": 140,
   "activeDays": 43,
-  "publicRepositories": 12,
+  "publicRepositories": 7,
   "languages": [
     {
       "name": "Jupyter Notebook",
       "bytes": 644258
     },
     {
-      "name": "C#",
-      "bytes": 467586
+      "name": "TypeScript",
+      "bytes": 399472
     },
     {
-      "name": "TypeScript",
-      "bytes": 457104
+      "name": "C#",
+      "bytes": 391279
     },
     {
       "name": "JavaScript",
-      "bytes": 183094
+      "bytes": 158233
     },
     {
       "name": "CSS",
       "bytes": 151549
-    },
-    {
-      "name": "PowerShell",
-      "bytes": 113711
     },
     {
       "name": "Python",
@@ -34,11 +30,15 @@
     },
     {
       "name": "Astro",
-      "bytes": 43285
+      "bytes": 42216
     },
     {
       "name": "Java",
       "bytes": 37996
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 36275
     },
     {
       "name": "HTML",
